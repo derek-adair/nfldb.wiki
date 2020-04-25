@@ -90,7 +90,7 @@ nfldb, it is impossible to corrupt your database by killing `nfldb-update`.
 ### The grimy details
 
 All data in `nfldb` is retrieved via 
-[nflgame](https://github.com/BurntSushi/nflgame), which queries a JSON feed on 
+[nflgame](https://github.com/derek-adair/nflgame), which queries a JSON feed on 
 NFL.com that is updated approximately every 15 seconds. Those data updates can 
 be inserted in your `nfldb` database by running the `nfldb-update` command.
 

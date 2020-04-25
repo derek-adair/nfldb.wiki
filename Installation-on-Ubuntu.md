@@ -6,7 +6,7 @@ all linux distros, and have also removed notes about Windows or Mac
 installation, as the point of this wiki is to be Ubuntu-specific (though my 
 guess would be it applies to most Debian-based systems). Thus, please start 
 your installation by reading the beginning of the main [installation 
-wiki](https://github.com/BurntSushi/nfldb/wiki/Installation).
+wiki](https://github.com/derek-adair/nfldb/wiki/Installation).
 
 **It is important that you install the database before the nfldb Python 
 module**. This is to prevent nfldb from accidentally creating an empty database 

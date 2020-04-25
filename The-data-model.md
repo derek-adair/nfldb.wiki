@@ -40,7 +40,7 @@ that is scraped.) NFL.com pages are used so that players can be matched with
 their statistical data via unique identifiers, rather than having to rely on a 
 fuzzy name matching algorithm. (If you're interested in how the scraping is
 done, please see the
-[nflgame-update-players](https://github.com/BurntSushi/nflgame/blob/master/scripts/nflgame-update-players)
+[nflgame-update-players](https://github.com/derek-adair/nflgame/blob/master/scripts/nflgame-update-players)
 script in the nflgame repository.)
 
 This data includes players who are no longer playing. In this case, their team 
@@ -215,5 +215,5 @@ The second is a full ER diagram, with all of the statistical categories:
 
 If you're curious, the above ER diagrams are automatically generated with the
 [nfldb-write-erd](../blob/master/scripts/nfldb-write-erd)
-script using a utility I wrote called [erd](https://github.com/BurntSushi/erd).
+script using a utility I wrote called [erd](https://github.com/derek-adair/erd).
 

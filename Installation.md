@@ -157,7 +157,7 @@ of tables:
      public | team        | table | nfldb
     (7 rows)
 
-If you're a Windows user, [follow this guide.](https://github.com/BurntSushi/nfldb/wiki/Detailed-Windows-PostgreSQL-installation)
+If you're a Windows user, [follow this guide.](https://github.com/derek-adair/nfldb/wiki/Detailed-Windows-PostgreSQL-installation)
 
 
 ## Installing the nfldb Python module
@@ -199,7 +199,7 @@ Once the nfldb Python module is installed, only one step remains: we need to
 tell nfldb how to connect to the database you created earlier. You'll need
 to find the default configuration file that was installed with nfldb, or use 
 the sample in the 
-[repository](https://github.com/BurntSushi/nfldb/blob/master/config.ini.sample). 
+[repository](https://github.com/derek-adair/nfldb/blob/master/config.ini.sample). 
 On Unix based systems, it will probably be in one of these locations:
 
     /etc/xdg/nfldb/config.ini.sample

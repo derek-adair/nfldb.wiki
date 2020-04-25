@@ -1,4 +1,4 @@
-NOTE: Getting your Python environment successfully configured is an important first step; if you are new to Python, then [Python & Pip installation steps](https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation) may be helpful to you before continuing with these instructions.
+NOTE: Getting your Python environment successfully configured is an important first step; if you are new to Python, then [Python & Pip installation steps](https://github.com/derek-adair/nfldb/wiki/Python-&-pip-Windows-installation) may be helpful to you before continuing with these instructions.
 
 In general, the steps for installing `nfldb` in Windows are the same as instructions detailed [here](Installation) with a few exceptions.
 
@@ -8,7 +8,7 @@ In general, the steps for installing `nfldb` in Windows are the same as instruct
  (In Windows 8, it may be necessary to click "More Info" and "Run Anyways" options)
 
 3. Now we can `pip install nfldb` (or `pip install --upgrade nfldb`)  
-_For you visual learners out there, steps 4.-15. below are reproduced in greater detail [here](https://github.com/BurntSushi/nfldb/wiki/Detailed-Windows-PostgreSQL-installation)_
+_For you visual learners out there, steps 4.-15. below are reproduced in greater detail [here](https://github.com/derek-adair/nfldb/wiki/Detailed-Windows-PostgreSQL-installation)_
 
 4. Download and install PostgreSQL:
   - here: https://www.postgresql.org/download/windows/

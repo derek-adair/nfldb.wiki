@@ -1,4 +1,4 @@
-With nfldb and [nflvid](https://github.com/BurntSushi/nflvid), it is possible 
+With nfldb and [nflvid](https://github.com/derek-adair/nflvid), it is possible 
 to search for a set of plays, open them as a playlist in a video player and 
 watch the actual game footage of each play. Game footage can be all-22 coach 
 video or the regular broadcast footage.
@@ -48,9 +48,9 @@ automatically. (Without video analysis.)
 
 To get the examples in this wiki to work, you must have
 [nfldb installed](Installation). You must also
-[install nflvid](https://github.com/BurntSushi/nflvid/blob/master/README.md#installation),
+[install nflvid](https://github.com/derek-adair/nflvid/blob/master/README.md#installation),
 which is on PyPI. If you're on Windows, there are
-[special instructions for you on the nflvid wiki](https://github.com/BurntSushi/nflvid/wiki/Windows-Installation).
+[special instructions for you on the nflvid wiki](https://github.com/derek-adair/nflvid/wiki/Windows-Installation).
 
 Installing nflvid can be tricky because it requires run-time dependencies like 
 `ffmpeg` and `rtmpdump`. Moreover, downloading huge video files can sometimes 
@@ -59,7 +59,7 @@ need `rtmpdump` **with KSV's patch**. Otherwise, coach footage might download
 successfully but you will be unable to play it. (If someone more knowledgeable 
 than me on video playback would like to add something about why this is, that 
 would be great.)
-[I maintain a fork of rtmpdump with KSV's patch](https://github.com/BurntSushi/rtmpdump-ksv)
+[I maintain a fork of rtmpdump with KSV's patch](https://github.com/derek-adair/rtmpdump-ksv)
 that I try to keep up to date with upstream changes from
 `git://git.ffmpeg.org/rtmpdump`.
 
@@ -126,10 +126,10 @@ download command from last night. It will automatically retry the downloads for
 the games I just deleted.
 
 If you run into problems, please thoroughly read
-[nflvid's README](https://github.com/BurntSushi/nflvid/blob/master/README.md)
+[nflvid's README](https://github.com/derek-adair/nflvid/blob/master/README.md)
 to make sure you haven't missed anything. Then either join us on IRC/FreeNode 
 at `#nflgame` or
-[open a new issue on nflvid's issue tracker](https://github.com/BurntSushi/nflvid/issues/new).
+[open a new issue on nflvid's issue tracker](https://github.com/derek-adair/nflvid/issues/new).
 
 
 ### Watching footage
