@@ -203,7 +203,7 @@ valid Python code**. The string you provide is passed directly to Python's
 
 We can specify additional search criteria by subsequent uses of the `--game` or 
 `-g` flag, which is similar to using the
-[Query.game](http://pdoc.burntsushi.net/nfldb#nfldb.Query.game)
+[Query.game](http://nfldb.derekadair.com/#nfldb.Query.game)
 method to specify search criteria for games. We can do something similar for 
 drives, plays and players. Moreover, we can make `Clock`, `PossessionTime` or 
 `FieldPosition` values with the `Clock`, `Field` or `PTime` functions.

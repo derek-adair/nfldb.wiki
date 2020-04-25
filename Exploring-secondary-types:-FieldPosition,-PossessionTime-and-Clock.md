@@ -3,14 +3,14 @@ there are also several secondary types that describe common data in the
 database. Below is a list with a brief description of each and a link to its 
 API documentation:
 
-* [FieldPosition](http://pdoc.burntsushi.net/nfldb#nfldb.FieldPosition) - This 
+* [FieldPosition](http://nfldb.derekadair.com/#nfldb.FieldPosition) - This 
   type is used to describe field position values in the `drive` and `play` 
   tables. This includes knowledge of possession. (i.e., There is a distinction 
   between being on one's own 45 yard line and the opponent's 45 yard line.)
-* [PossessionTime](http://pdoc.burntsushi.net/nfldb#nfldb.PossessionTime) - 
+* [PossessionTime](http://nfldb.derekadair.com/#nfldb.PossessionTime) - 
   Represents the amount of time that an offense has the ball. This only 
   describes values in the `drive` table.
-* [Clock](http://pdoc.burntsushi.net/nfldb#nfldb.Clock) - Represents the phase 
+* [Clock](http://nfldb.derekadair.com/#nfldb.Clock) - Represents the phase 
   and clock time (if applicable) of a point in the game. This includes pregame, 
   half time, over time, etc. This describes values in the `drive` and `play` 
   tables.
@@ -29,7 +29,7 @@ this implies a range of valid values for elapsed seconds: `0 <= s <= 900` where
 `s` is the number of seconds elapsed.
 
 We can create a new `Clock` object with its
-[constructor method](http://pdoc.burntsushi.net/nfldb#nfldb.Clock.__init__):
+[constructor method](http://nfldb.derekadair.com/#nfldb.Clock.__init__):
 
 ```python
 c = nfldb.Clock(nfldb.Enums.game_phase.Q2, 61)
@@ -44,7 +44,7 @@ Q2 13:59
 ```
 
 We pass a game phase from the
-[game_phase](http://pdoc.burntsushi.net/nfldb#nfldb.Enums.game_phase)
+[game_phase](http://nfldb.derekadair.com/#nfldb.Enums.game_phase)
 enumeration, which corresponds to a set of values allowed to be a game phase.
 Any other value will cause an assertion error.
 
@@ -53,7 +53,7 @@ since the start of the quarter. Thus, the game clock should read `13:59`. But
 thinking in terms of *elapsed* seconds is really inconvenient, and writing out 
 an enumeration value can be a bit painful. Therefore, we can make `Clock` 
 values with the more convenient
-[Clock.from_str](http://pdoc.burntsushi.net/nfldb#nfldb.Clock.from_str)
+[Clock.from_str](http://nfldb.derekadair.com/#nfldb.Clock.from_str)
 function:
 
 ```python
@@ -101,12 +101,12 @@ to a natural ordering.
 
 `PossessionTime` objects are fairly straight forward: they represent the time 
 elapsed by a single drive. The only value that has this type is the
-[Drive.pos_time](http://pdoc.burntsushi.net/nfldb#nfldb.Drive.pos_time)
+[Drive.pos_time](http://nfldb.derekadair.com/#nfldb.Drive.pos_time)
 attribute.
 
 Instances of the `PossessionTime` class can be instantiated with its
 [constructor 
-method](http://pdoc.burntsushi.net/nfldb#nfldb.PossessionTime.__init__).
+method](http://nfldb.derekadair.com/#nfldb.PossessionTime.__init__).
 For example, this represents a possession time of `298` seconds:
 
 ```python
@@ -123,7 +123,7 @@ Which has output:
 
 But wouldn't it be nice to be able to just say `04:58`? Just like `Clock` has 
 the `Clock.from_str` convenience function, `PossessionTime` has the
-[PossessionTime.from_str](http://pdoc.burntsushi.net/nfldb#nfldb.PossessionTime.from_str)
+[PossessionTime.from_str](http://nfldb.derekadair.com/#nfldb.PossessionTime.from_str)
 convenience function:
 
 ```python
@@ -182,7 +182,7 @@ So `-45` corresponds to your own `5` yard line while `45` corresponds to your
 opponent's `5` yard line.
 
 New instances of `FieldPosition` can be created with its
-[constructor method](http://pdoc.burntsushi.net/nfldb#nfldb.FieldPosition):
+[constructor method](http://nfldb.derekadair.com/#nfldb.FieldPosition):
 
 ```python
 fp = nfldb.FieldPosition(5)
@@ -210,7 +210,7 @@ which team has possession of the ball, so the field territory is labeled with
 
 Just like with the previous types, thinking about field positions in terms of 
 offsets is pretty strange. Thus, there is a more convenient
-[FieldPosition.from_str](http://pdoc.burntsushi.net/nfldb#nfldb.FieldPosition.from_str)
+[FieldPosition.from_str](http://nfldb.derekadair.com/#nfldb.FieldPosition.from_str)
 function that lets you make `FieldPosition` objects from a string:
 
 ```python

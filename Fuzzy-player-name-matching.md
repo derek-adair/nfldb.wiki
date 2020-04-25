@@ -14,7 +14,7 @@ Even worse, different players can have precisely the same name. So there must
 be a way to filter based on other criteria like team and position.
 
 nfldb attempts to partially solve this problem by providing the
-[player_search](http://pdoc.burntsushi.net/nfldb#nfldb.player_search)
+[player_search](http://nfldb.derekadair.com/#nfldb.player_search)
 function, which takes a database handle and a full name and returns the closest 
 matching player in the database along with a similarity score.
 (Similarity is measured with the
@@ -108,7 +108,7 @@ Similarity score: 6, Player: Robert Ortiz (UNK, UNK)
 
 Finally, the results of `player_search` can be *correctly* integrated with the 
 query interface by using the
-[player_id](http://pdoc.burntsushi.net/nfldb#nfldb.Player.player_id)
+[player_id](http://nfldb.derekadair.com/#nfldb.Player.player_id)
 attribute of the `Player` object returned. The reason we use `player_id` 
 instead of a player's full name is that `player_id` is guaranteed to be unique 
 by the database, while the player's full name might not be.

@@ -38,7 +38,7 @@ And the output will be the same as above.
 
 This is nice and all, but what if you want to combine more than one field 
 disjunctively? This can be done by using the
-[QueryOR](http://pdoc.burntsushi.net/nfldb#nfldb.QueryOR)
+[QueryOR](http://nfldb.derekadair.com/#nfldb.QueryOR)
 function, which creates a regular Query class, but it combines *all* criteria 
 disjunctively. For example, to get every game in nfldb where either the home 
 or the away team had at least 59 points:
@@ -79,7 +79,7 @@ conjunctive and the other is disjunctive. So to restrict our search for big
 scoring games to only the 2012 regular season, we can make one disjunctive 
 query for the big scores, and another query for the conjunctive criteria that 
 games be in the 2012 regular season. We can them combine the queries with the
-[andalso](http://pdoc.burntsushi.net/nfldb#nfldb.Query.andalso)
+[andalso](http://nfldb.derekadair.com/#nfldb.Query.andalso)
 method:
 
 ```python
@@ -130,7 +130,7 @@ Regular 2012 week 17 on 12/30 at 04:25PM, MIA (0) at NE (28)
 
 To illustrate the logic actually used here, we can dump an approximation of the 
 WHERE clause used in the corresponding SQL with the
-[show_where](http://pdoc.burntsushi.net/nfldb#nfldb.Query.show_where)
+[show_where](http://nfldb.derekadair.com/#nfldb.Query.show_where)
 method.
 
 ```python

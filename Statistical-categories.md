@@ -1,6 +1,6 @@
 The following is a list of statistical categories available on `nfldb`
-instances of the [Play](http://pdoc.burntsushi.net/nfldb#nfldb.Play) and
-[PlayPlayer](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer) classes.
+instances of the [Play](http://nfldb.derekadair.com/#nfldb.Play) and
+[PlayPlayer](http://nfldb.derekadair.com/#nfldb.PlayPlayer) classes.
 
 They are listed here to prevent them from cluttering the API documentation.
 Note that this list *complements* the instance variables in the API

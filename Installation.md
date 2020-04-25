@@ -105,7 +105,7 @@ password for the postgres user again):
 
 And enable the `fuzzystrmatch` extension so that you can do fuzzy player 
 searching with 
-[player_search](http://pdoc.burntsushi.net/nfldb#nfldb.player_search):
+[player_search](http://nfldb.derekadair.com/#nfldb.player_search):
 
     psql -U postgres -c 'CREATE EXTENSION fuzzystrmatch;' nfldb
 

@@ -3,7 +3,7 @@ an interface to quickly search nfldb's database and return results in
 convenient Python types.
 
 Before we get started, please *briefly familiarize yourself* with the
-[API for the Query class](http://pdoc.burntsushi.net/nfldb#nfldb.Query). 
+[API for the Query class](http://nfldb.derekadair.com/#nfldb.Query). 
 Namely, get a feel for the methods available and get your juices flowing by 
 reading a few of the examples.
 
@@ -11,11 +11,11 @@ Also, I encourage you to tweak the examples you find here to satisfy your
 curiosity. In order to that though, you will need to know which statistical 
 categories are available to you. Many of them are documented as instance 
 variables on the following classes:
-[Game](http://pdoc.burntsushi.net/nfldb#nfldb.Game),
-[Drive](http://pdoc.burntsushi.net/nfldb#nfldb.Drive),
-[Play](http://pdoc.burntsushi.net/nfldb#nfldb.Play),
-[PlayPlayer](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer) and
-[Player](http://pdoc.burntsushi.net/nfldb#nfldb.Player).
+[Game](http://nfldb.derekadair.com/#nfldb.Game),
+[Drive](http://nfldb.derekadair.com/#nfldb.Drive),
+[Play](http://nfldb.derekadair.com/#nfldb.Play),
+[PlayPlayer](http://nfldb.derekadair.com/#nfldb.PlayPlayer) and
+[Player](http://nfldb.derekadair.com/#nfldb.Player).
 But all of the play and player statistics are documented on the
 [statistical
 categories](Statistical-categories)
@@ -35,29 +35,29 @@ db = nfldb.connect()
 ```
 
 The
-[nfldb.connect](http://pdoc.burntsushi.net/nfldb#nfldb.connect)
+[nfldb.connect](http://nfldb.derekadair.com/#nfldb.connect)
 function will read your configuration file, connect to the database, perform 
 any available schema upgrades to your database and return a handle to the 
 database. `nfldb.connect` can also take specific connection information if you 
 don't want to use a configuration file.
 
 The next step is running a successful query. The
-[nfldb.Query](http://pdoc.burntsushi.net/nfldb#nfldb.Query)
+[nfldb.Query](http://nfldb.derekadair.com/#nfldb.Query)
 constructor takes a `db` parameter that it uses to connect to the database.
 Search criteria can then be specified with the following methods:
-[game](http://pdoc.burntsushi.net/nfldb#nfldb.Query.game),
-[drive](http://pdoc.burntsushi.net/nfldb#nfldb.Query.drive),
-[play](http://pdoc.burntsushi.net/nfldb#nfldb.Query.play),
-[player](http://pdoc.burntsushi.net/nfldb#nfldb.Query.player) or
-[aggregate](http://pdoc.burntsushi.net/nfldb#nfldb.Query.aggregate).
+[game](http://nfldb.derekadair.com/#nfldb.Query.game),
+[drive](http://nfldb.derekadair.com/#nfldb.Query.drive),
+[play](http://nfldb.derekadair.com/#nfldb.Query.play),
+[player](http://nfldb.derekadair.com/#nfldb.Query.player) or
+[aggregate](http://nfldb.derekadair.com/#nfldb.Query.aggregate).
 Once criteria have been specified, results can be retrieved with one of the 
 following methods:
-[as_games](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_games),
-[as_drives](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_drives),
-[as_plays](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_plays),
-[as_play_players](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_play_players),
-[as_players](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_players) or
-[as_aggregate](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_aggregate).
+[as_games](http://nfldb.derekadair.com/#nfldb.Query.as_games),
+[as_drives](http://nfldb.derekadair.com/#nfldb.Query.as_drives),
+[as_plays](http://nfldb.derekadair.com/#nfldb.Query.as_plays),
+[as_play_players](http://nfldb.derekadair.com/#nfldb.Query.as_play_players),
+[as_players](http://nfldb.derekadair.com/#nfldb.Query.as_players) or
+[as_aggregate](http://nfldb.derekadair.com/#nfldb.Query.as_aggregate).
 
 If all is well, then the following should print the all of the preseason games 
 of the 2013 season for the Patriots:
@@ -122,9 +122,9 @@ article.)
 ### Mix and match criteria and results
 
 Just because we used the
-[game](http://pdoc.burntsushi.net/nfldb#nfldb.Query.game)
+[game](http://nfldb.derekadair.com/#nfldb.Query.game)
 method to specify criteria doesn't mean we *have* to use the
-[as_games](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_games)
+[as_games](http://nfldb.derekadair.com/#nfldb.Query.as_games)
 method to retrieve results. For example, we could do a similar search as 
 before, but get the results as drives:
 
@@ -283,6 +283,6 @@ that go more in depth with some features:
 * [Fuzzy player name matching](Fuzzy-player-name-matching)
 * [Exploring secondary types: FieldPosition, PossessionTime and Clock](Exploring-secondary-types:-FieldPosition,-PossessionTime-and-Clock)
 * [Aggregate searching](Aggregate-searching)
-* [Breaking the shackles of the query interface with nfldb's types](Breaking-the-shackles-of-the-query-interface-with-nfldb's-types)
+* [Breaking the shackles of the query interface with nfldb's types](Breaking-the-shackles-of-the-query-interface-with-nfldbs-types)
 * [More examples](More-examples)
 

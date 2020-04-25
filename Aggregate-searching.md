@@ -3,11 +3,11 @@ Sometimes you want to gather aggregate statistics over a period of time.
 Whether that's only a couple plays, drives, games or seasons is up to you.
 
 The recommended way to search and retrieve aggregate statistics is by using the
-[aggregate](http://pdoc.burntsushi.net/nfldb#nfldb.Query.aggregate)
+[aggregate](http://nfldb.derekadair.com/#nfldb.Query.aggregate)
 method to specify aggregate search criteria, and the
-[as_aggregate](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_aggregate)
+[as_aggregate](http://nfldb.derekadair.com/#nfldb.Query.as_aggregate)
 method to return aggregated statistics as
-[PlayPlayer](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer)
+[PlayPlayer](http://nfldb.derekadair.com/#nfldb.PlayPlayer)
 objects.
 
 In this article, "aggregating statistics" essentially means "adding 

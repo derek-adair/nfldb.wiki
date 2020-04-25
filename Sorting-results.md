@@ -30,9 +30,9 @@ And the output is:
 
 On my system, the above took **7.186** seconds to complete. Now let's try 
 sorting and limiting with the Query interface by using the
-[sort](http://pdoc.burntsushi.net/nfldb#nfldb.Query.sort)
+[sort](http://nfldb.derekadair.com/#nfldb.Query.sort)
 and
-[limit](http://pdoc.burntsushi.net/nfldb#nfldb.Query.limit)
+[limit](http://nfldb.derekadair.com/#nfldb.Query.limit)
 methods:
 
 ```python
@@ -120,7 +120,7 @@ And the output is:
 At this moment in time, the `sort` method can only be used to sort fields on 
 the results given. For example, if you're retrieving plays, then you can't sort 
 them by the
-[start_time](http://pdoc.burntsushi.net/nfldb#nfldb.Game.start_time)
+[start_time](http://nfldb.derekadair.com/#nfldb.Game.start_time)
 field, which is an attribute of a game. It is possible this restriction will be 
 lifted in the future.
 

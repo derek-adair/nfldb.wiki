@@ -6,7 +6,7 @@ corresponds to a single *instance* of that table's class.
 
 For example, if we get the games played in week 1 of the 2013 season, the 
 return value of
-[as_games](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_games)
+[as_games](http://nfldb.derekadair.com/#nfldb.Query.as_games)
 is a *list of instances of the Game class*. (Or equivalently, *Game objects*.)
 We can demonstrate this with an example by inspecting the type of the return 
 value:
@@ -48,7 +48,7 @@ While the `dir` function is useful for such things, nfldb has comprehensive API
 documentation that includes instance variables like `day_of_week` or 
 `home_team`. You can view documentation for each attribute in the
 [documentation for the Game 
-class](http://pdoc.burntsushi.net/nfldb#nfldb.Game).
+class](http://nfldb.derekadair.com/#nfldb.Game).
 (Note that attributes starting with an underscore are not part of the public 
 interface and should not be used.)
 
@@ -56,24 +56,24 @@ You can do similar things for the other `as_*` methods of the query interface.
 The following is a list of all the `as_*` methods with a link to the API 
 documentation for the types of objects they return:
 
-* [as_players](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_players)
+* [as_players](http://nfldb.derekadair.com/#nfldb.Query.as_players)
   returns a list of
-  [Player](http://pdoc.burntsushi.net/nfldb#nfldb.Player) objects.
-* [as_games](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_games)
+  [Player](http://nfldb.derekadair.com/#nfldb.Player) objects.
+* [as_games](http://nfldb.derekadair.com/#nfldb.Query.as_games)
   returns a list of
-  [Game](http://pdoc.burntsushi.net/nfldb#nfldb.Game) objects.
-* [as_drives](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_drives)
+  [Game](http://nfldb.derekadair.com/#nfldb.Game) objects.
+* [as_drives](http://nfldb.derekadair.com/#nfldb.Query.as_drives)
   returns a list of
-  [Drive](http://pdoc.burntsushi.net/nfldb#nfldb.Drive) objects.
-* [as_plays](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_plays)
+  [Drive](http://nfldb.derekadair.com/#nfldb.Drive) objects.
+* [as_plays](http://nfldb.derekadair.com/#nfldb.Query.as_plays)
   returns a list of
-  [Play](http://pdoc.burntsushi.net/nfldb#nfldb.Play) objects.
-* [as_play_players](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_play_players) 
+  [Play](http://nfldb.derekadair.com/#nfldb.Play) objects.
+* [as_play_players](http://nfldb.derekadair.com/#nfldb.Query.as_play_players) 
   returns a list of 
-  [PlayPlayer](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer) objects.
-* [as_aggregate](http://pdoc.burntsushi.net/nfldb#nfldb.Query.as_aggregate) 
+  [PlayPlayer](http://nfldb.derekadair.com/#nfldb.PlayPlayer) objects.
+* [as_aggregate](http://nfldb.derekadair.com/#nfldb.Query.as_aggregate) 
   returns a list of 
-  [PlayPlayer](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer) objects.
+  [PlayPlayer](http://nfldb.derekadair.com/#nfldb.PlayPlayer) objects.
 
 **Whenever you need to access data in the database, the aforementioned methods 
 in the query interface should be the primary means of getting that data**. This 
@@ -96,7 +96,7 @@ you to fetch a single row from the corresponding table by using its primary key
 identifier.
 
 For example, for games, you can use the
-[Game.from_id](http://pdoc.burntsushi.net/nfldb#nfldb.Game.from_id)
+[Game.from_id](http://nfldb.derekadair.com/#nfldb.Game.from_id)
 function to retrieve one game using its GSIS identifier:
 
 ```python
@@ -137,7 +137,7 @@ Said differently, each play contains zero or more players.
 All of these relationships are manifest in the attributes of the types 
 described earlier. For example, if you have a `Game` object, then you can
 access the drives of that game via the
-[drives](http://pdoc.burntsushi.net/nfldb#nfldb.Game.drives)
+[drives](http://nfldb.derekadair.com/#nfldb.Game.drives)
 attribute:
 
 ```python
@@ -180,17 +180,17 @@ following table shows all of them.
 
 Type | Relationship | Attribute | Return type
 --- | --- | --- | ---
-[Game](http://pdoc.burntsushi.net/nfldb#nfldb.Game) | has many | [drives](http://pdoc.burntsushi.net/nfldb#nfldb.Game.drives) | list of [Drive](http://pdoc.burntsushi.net/nfldb#nfldb.Drive)
-[Game](http://pdoc.burntsushi.net/nfldb#nfldb.Game) | has many | [plays](http://pdoc.burntsushi.net/nfldb#nfldb.Game.plays) | list of [Play](http://pdoc.burntsushi.net/nfldb#nfldb.Play)
-[Game](http://pdoc.burntsushi.net/nfldb#nfldb.Game) | has many | [play_players](http://pdoc.burntsushi.net/nfldb#nfldb.Game.play_players) | list of [PlayPlayer](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer)
-[Game](http://pdoc.burntsushi.net/nfldb#nfldb.Game) | has many | [players](http://pdoc.burntsushi.net/nfldb#nfldb.Game.players) | list of pairs (team_name, [Player](http://pdoc.burntsushi.net/nfldb#nfldb.Player))
-[Drive](http://pdoc.burntsushi.net/nfldb#nfldb.Drive) | belongs to a | [game](http://pdoc.burntsushi.net/nfldb#nfldb.Drive.game) | a [Game](http://pdoc.burntsushi.net/nfldb#nfldb.Game)
-[Drive](http://pdoc.burntsushi.net/nfldb#nfldb.Drive) | has many | [plays](http://pdoc.burntsushi.net/nfldb#nfldb.Drive.plays) | list of [Play](http://pdoc.burntsushi.net/nfldb#nfldb.Play)
-[Drive](http://pdoc.burntsushi.net/nfldb#nfldb.Drive) | has many | [play_players](http://pdoc.burntsushi.net/nfldb#nfldb.Drive.play_players) | list of [PlayPlayer](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer)
-[Play](http://pdoc.burntsushi.net/nfldb#nfldb.Play) | belongs to a | [drive](http://pdoc.burntsushi.net/nfldb#nfldb.Play.drive) | a [Drive](http://pdoc.burntsushi.net/nfldb#nfldb.Drive)
-[Play](http://pdoc.burntsushi.net/nfldb#nfldb.Play) | has many | [play_players](http://pdoc.burntsushi.net/nfldb#nfldb.Drive.play_players) | list of [PlayPlayer](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer)
-[PlayPlayer](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer) | belongs to a | [play](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer.play) | a [Play](http://pdoc.burntsushi.net/nfldb#nfldb.Play)
-[PlayPlayer](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer) | belongs to a | [player](http://pdoc.burntsushi.net/nfldb#nfldb.PlayPlayer.player) | a [Player](http://pdoc.burntsushi.net/nfldb#nfldb.Player)
+[Game](http://nfldb.derekadair.com/#nfldb.Game) | has many | [drives](http://nfldb.derekadair.com/#nfldb.Game.drives) | list of [Drive](http://nfldb.derekadair.com/#nfldb.Drive)
+[Game](http://nfldb.derekadair.com/#nfldb.Game) | has many | [plays](http://nfldb.derekadair.com/#nfldb.Game.plays) | list of [Play](http://nfldb.derekadair.com/#nfldb.Play)
+[Game](http://nfldb.derekadair.com/#nfldb.Game) | has many | [play_players](http://nfldb.derekadair.com/#nfldb.Game.play_players) | list of [PlayPlayer](http://nfldb.derekadair.com/#nfldb.PlayPlayer)
+[Game](http://nfldb.derekadair.com/#nfldb.Game) | has many | [players](http://nfldb.derekadair.com/#nfldb.Game.players) | list of pairs (team_name, [Player](http://nfldb.derekadair.com/#nfldb.Player))
+[Drive](http://nfldb.derekadair.com/#nfldb.Drive) | belongs to a | [game](http://nfldb.derekadair.com/#nfldb.Drive.game) | a [Game](http://nfldb.derekadair.com/#nfldb.Game)
+[Drive](http://nfldb.derekadair.com/#nfldb.Drive) | has many | [plays](http://nfldb.derekadair.com/#nfldb.Drive.plays) | list of [Play](http://nfldb.derekadair.com/#nfldb.Play)
+[Drive](http://nfldb.derekadair.com/#nfldb.Drive) | has many | [play_players](http://nfldb.derekadair.com/#nfldb.Drive.play_players) | list of [PlayPlayer](http://nfldb.derekadair.com/#nfldb.PlayPlayer)
+[Play](http://nfldb.derekadair.com/#nfldb.Play) | belongs to a | [drive](http://nfldb.derekadair.com/#nfldb.Play.drive) | a [Drive](http://nfldb.derekadair.com/#nfldb.Drive)
+[Play](http://nfldb.derekadair.com/#nfldb.Play) | has many | [play_players](http://nfldb.derekadair.com/#nfldb.Drive.play_players) | list of [PlayPlayer](http://nfldb.derekadair.com/#nfldb.PlayPlayer)
+[PlayPlayer](http://nfldb.derekadair.com/#nfldb.PlayPlayer) | belongs to a | [play](http://nfldb.derekadair.com/#nfldb.PlayPlayer.play) | a [Play](http://nfldb.derekadair.com/#nfldb.Play)
+[PlayPlayer](http://nfldb.derekadair.com/#nfldb.PlayPlayer) | belongs to a | [player](http://nfldb.derekadair.com/#nfldb.PlayPlayer.player) | a [Player](http://nfldb.derekadair.com/#nfldb.Player)
 
 This sort of access is particularly useful when you want to see the context of 
 some statistics. For example, you've undoubtedly seen my example for computing 
@@ -265,7 +265,7 @@ And the output is:
 ```
 
 But let's look at the implementation of
-[Game.plays](http://pdoc.burntsushi.net/nfldb#nfldb.Game.plays):
+[Game.plays](http://nfldb.derekadair.com/#nfldb.Game.plays):
 
 ```python
 @property
@@ -283,7 +283,7 @@ def plays(self):
 
 The access to `self.drives` executes one query to get all drives for this game. 
 But *for each drive* the
-[Drive.plays](http://pdoc.burntsushi.net/nfldb#nfldb.Drive.plays)
+[Drive.plays](http://nfldb.derekadair.com/#nfldb.Drive.plays)
 attribute is accessed, which itself runs a query. Therefore, the number of
 queries in the above code is `1 game * # of drives`. This number can grow 
 *very* quickly if one isn't careful. For example:
@@ -322,7 +322,7 @@ interface gives you (or the hierarchy attributes).
 
 The nice thing is that there are simple examples of doing this in nfldb 
 already! For example, let's look at the implementation of the
-[Game.drives](http://pdoc.burntsushi.net/nfldb#nfldb.Game.drives)
+[Game.drives](http://nfldb.derekadair.com/#nfldb.Game.drives)
 attribute, which fetches a list of drives from the database:
 
 ```python
@@ -379,15 +379,15 @@ And the output is:
 
 There are three important things to note in the above code. Firstly, we 
 generate the columns to select automatically by using the
-[select_columns](http://pdoc.burntsushi.net/nfldb#nfldb.select_columns)
+[select_columns](http://nfldb.derekadair.com/#nfldb.select_columns)
 function. This ensures that all of the necessary information to construct a 
 `Drive` is included in each row. Secondly, we select drives in a particular 
 game by searching for drives belonging to a particular `gsis_id`. Thirdly and
 finally, we use the
-[Drive.from_row](http://pdoc.burntsushi.net/nfldb#nfldb.Drive.from_row)
+[Drive.from_row](http://nfldb.derekadair.com/#nfldb.Drive.from_row)
 function to construct a `Drive` from a SQL result row. This function is
 strictly a convenience and is a thin wrapper around the actual `Drive`
-[constructor method](http://pdoc.burntsushi.net/nfldb#nfldb.Drive.__init__).
+[constructor method](http://nfldb.derekadair.com/#nfldb.Drive.__init__).
 You may use the constructor method yourself, particularly when you want to
 change the columns you select.
 
