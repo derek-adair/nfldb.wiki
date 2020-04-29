@@ -35,15 +35,10 @@ guide that should be useful to read concurrently with this guide.
 
 ## Getting help
 
-If you run into any kind of trouble while trying to get nfldb installed, please 
-[open a new issue on nfldb's issue 
-tracker](../issues/new). If you're thinking, 
-"I'm not sure if this belongs on an issue tracker..." then my answer to you is: 
-"Yes it does! Post it!" Not only does it help me stay organized, but it 
-benefits others that come after you who run into similar problems.
+Please report anything you think is a bug in the [issue tracker](https://github.com/derek-adair/nfldb/issues)
 
-Alternatively, please join us on the IRC channel `#nflgame` at FreeNode and I 
-or someone else can help you as soon as we can.
+If you run into any kind of trouble while trying to get nfldb installed, please 
+[stop by discord](https://discord.gg/G7uay2). 
 
 
 ## Setting up the nfldb database
